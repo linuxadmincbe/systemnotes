@@ -17,4 +17,16 @@ pnpm run dev
 pnpm run build
 ```
 
+Cloudflare Pages için statik derleme:
+
+```bash
+pnpm run build:static
+```
+
+Cloudflare Pages ayarları:
+
+- Build command: `pnpm run build:static`
+- Build output directory: `out`
+- Production branch: `main`
+
 Site kaynakları `app/`, makaleler `app/posts.json`, görseller ise `public/uploads/` altında bulunur.
